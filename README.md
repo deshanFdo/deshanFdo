@@ -3,73 +3,109 @@
   <br />
   <img src="./assets/typing-text.svg" alt="Software Engineer | Backend and Full-Stack" width="600" />
   <br /><br />
-  <img src="https://img.shields.io/badge/Open_to-Associate_SE_%26_SE_roles-6366f1?style=for-the-badge" alt="Open to Associate SE and SE roles" />
+  <img src="https://img.shields.io/badge/Open_to-Associate_SE_%26_SE_Roles-6366f1?style=for-the-badge" alt="Open to Associate SE and SE Roles" />
   <img src="https://img.shields.io/badge/Based_in-Colombo%2C_Sri_Lanka-6366f1?style=for-the-badge" alt="Colombo, Sri Lanka" />
 </div>
 
 # Deshan Fernando
 
-**Software Engineer | Backend & Full-Stack | Colombo, Sri Lanka**
+**Software Engineer | Systems, Backend & Full-Stack | Colombo, Sri Lanka**
 
-Computer Science undergraduate at the University of Westminster / IIT, with software engineering internship experience at Sri Lanka Telecom. I build web applications with React, Node.js, TypeScript and SQL, with a focus on REST APIs, authentication and role-based access.
+Final-year Computer Science undergraduate at the University of Westminster / IIT, with Software Engineering internship experience at Sri Lanka Telecom. I build cross-platform desktop utilities, resilient backend APIs, and applied computer-vision pipelines.
 
-**Seeking Associate Software Engineer and Software Engineer opportunities.**
+**Open to Associate Software Engineer and Software Engineer opportunities.**
 
-[Portfolio](https://deshanfdo.github.io/Portfolio/) · [Email](mailto:deshanfernando67@gmail.com) · [LinkedIn](https://linkedin.com/in/DeshanFdo31)
+[Portfolio (Professional)](https://deshanfdo.github.io/Portfolio/) · [Portfolio (Fortnite Edition)](https://deshanfdo.github.io/Portfolio/fortnite) · [Email](mailto:deshanfernando67@gmail.com) · [LinkedIn](https://linkedin.com/in/DeshanFdo31)
+
+---
+
+## 🎧 Featured Flagship — WaveDock (AudioSwitch)
+
+> **Cross-platform Dynamic Island audio & media control utility for Windows & Linux.**
+
+- **Zero-Unplug Switching:** Sub-millisecond playback and microphone switching across 3.5mm AUX, Bluetooth headsets, and speakers via Core Audio COM (`IPolicyConfig`) on Windows and PipeWire/PulseAudio (`pactl`) on Linux.
+- **Per-App Routing & Mirroring:** Split audio by application across child PIDs / `sink-inputs`, mirror playback with `0–350 ms` WASAPI loopback FIFO sync delay, and view inline synced lyrics (`LRCLIB`) with `~0%` idle CPU when paused.
+- **Stack & Delivery:** `C#`, `.NET 8`, `WPF`, `Avalonia UI`, `WASAPI`, `PipeWire`, `Next.js 15`, `xUnit`, with SHA-256 verified auto-updates and `.exe` / `.deb` / `.tar.gz` releases.
+- **Links:** [Live Website & Simulator](https://audio-switch.vercel.app) · [Source Code](https://github.com/deshanFdo/bluetooth-AUX) · [Downloads](https://audio-switch.vercel.app/portable)
+
+---
 
 ## 💼 Experience
 
 **Software Engineer Intern — Sri Lanka Telecom** · June 2025 – May 2026
 
-- Built and maintained Node.js backend services for assessment and evaluation workflows.
-- Implemented role-based access and panel-level data isolation.
-- Developed reusable React components and improved assessor workflows.
-- Optimized database interactions and contributed through Agile sprints, debugging and code reviews.
+- Engineered RESTful Node.js & Express backend services for the Smart Employee System supporting RBAC-controlled assessment workflows across 8+ user roles.
+- Implemented JWT authentication with middleware-level route protection, dynamic permission resolution, and panel-level data isolation.
+- Refactored React assessor panels with local caching, parallel prefetching, and debounced queries, and restructured SQL queries with pagination to cut average API response time by ~40%.
+- Contributed through Agile sprints (Jira), debugging, documentation, and peer code reviews.
 
-## 🚀 Selected projects
+---
+
+## 🚀 Selected Projects
 
 | Project | Focus | Technologies |
 | --- | --- | --- |
-| [Enterprise Developer API Portal](https://github.com/deshanFdo/apiPortal) | Weather, stock and cryptocurrency dashboard with API gateway configuration and OpenAPI definitions | React, Node.js, Express, WSO2 API Manager, Docker |
-| [LawLinkLK](https://github.com/deshanFdo/LawLink-LK) | Platform connecting clients with lawyers in Sri Lanka | React, Node.js, MongoDB, Socket.IO |
-| [Clean Energy Website](https://github.com/deshanFdo/Clean-Energy-Website) | Team website about renewable energy | JavaScript, HTML, CSS |
-| [Extreme Encode 2024](https://github.com/deshanFdo/Extreme-Encode-2024) | Selected competitive programming questions and solutions | Algorithms and problem solving |
+| [WaveDock (AudioSwitch)](https://github.com/deshanFdo/bluetooth-AUX) | Cross-platform Dynamic Island audio switcher, per-app router & loopback mirror | C#, .NET 8, WPF, Avalonia, WASAPI, PipeWire |
+| AI Floorplan-to-3D House Generator | Multi-stage CV pipeline extracting architectural primitives into 3D models | Python, PyTorch, YOLO, OpenCV, FastAPI, React |
+| [TaskFlow AI](https://github.com/deshanFdo/taskflow-nestjs-api) | Validated task API with JWT auth, OpenAPI docs & Gemini AI assistance | NestJS, TypeScript, PostgreSQL, Gemini AI |
+| [LawLinkLK](https://github.com/deshanFdo/LawLink-LK) | Real-time legal consultation platform with Socket.IO chat & AI assistant | React, Node.js, MongoDB, Socket.IO, OpenAI API |
+| [Enterprise Developer API Portal](https://github.com/deshanFdo/apiPortal) | Live Weather, Stocks & Crypto dashboard behind WSO2 API Manager | React 19, Node.js, Express 5, WSO2, Docker |
+| E-Commerce Microservices Platform | Decomposed Spring Boot services with Redis caching & RabbitMQ events | Java, Spring Boot, PostgreSQL, Redis, RabbitMQ, AWS EC2 |
 
-## 🛠️ Technical focus
+---
 
-- **Backend:** Node.js, Express, TypeScript, REST APIs, JWT, RBAC
-- **Frontend:** React, JavaScript, HTML, CSS, Tailwind CSS
-- **Data:** MySQL, MongoDB
-- **Tools:** Git, Docker, GitHub Actions, Postman, Jira
+## 🛠️ Technical Stack
 
-
+- **Systems & Backend:** C#, .NET 8, Node.js, Express, NestJS, Java, Spring Boot, FastAPI, REST APIs, JWT, RBAC
+- **Frontend & Desktop UI:** TypeScript, React, Next.js, WPF, Avalonia UI, Tailwind CSS, Socket.IO
+- **Data & Messaging:** PostgreSQL, MySQL, MongoDB, Redis, RabbitMQ
+- **AI, Vision & DevOps:** Python, PyTorch, YOLO, OpenCV, Docker, GitHub Actions, WSO2 API Manager, AWS EC2, Postman, Jira
 
 <div align="center">
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+
+![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white)
+![.NET](https://img.shields.io/badge/.NET_8-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
+![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-005C84?style=for-the-badge&logo=mysql&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
+
 </div>
+
+---
+
+## 🏆 Certifications & Competitions
+
+- **Microsoft Azure Fundamentals (AZ-900)** — Cloud Fundamentals
+- **Postman API Fundamentals** — Student Expert / API Workflows
+- **Meta — Databases for Back-End Development** — Relational Schema & Query Design
+- **IEEE Xtreme Encode (2024) & IEEE Xtreme (2025)** — Team Leader & Competitive Algorithmic Problem Solving ([Extreme Encode 2024](https://github.com/deshanFdo/Extreme-Encode-2024))
+- **Hult Prize (2026)** — Collaborative Product & Impact Problem Solving
+
+---
 
 ## 🎓 Education
 
-**BSc (Hons) Computer Science** — University of Westminster / IIT, Sri Lanka
-Expected graduation: May 2027
-
-**Foundation Certificate in Higher Education IT** — IIT, Sri Lanka · Distinction
+- **BSc (Hons) in Computer Science** — University of Westminster, UK (at IIT, Sri Lanka) · Expected May 2027
+- **Foundation Certificate in Higher Education IT** — Informatics Institute of Technology (IIT), Sri Lanka · Distinction
 
 For opportunities or questions about my work, [email me](mailto:deshanfernando67@gmail.com).
 
-## 📊 GitHub activity
+---
+
+## 📊 GitHub Activity
 
 <div align="center">
   <a href="https://github.com/deshanFdo?tab=repositories">
@@ -83,7 +119,7 @@ For opportunities or questions about my work, [email me](mailto:deshanfernando67
 
 <p align="center"><sub>Cards are provided by external services. Explore my repositories using the links above if a card is unavailable.</sub></p>
 
-## 🐍 Contribution snake
+## 🐍 Contribution Snake
 
 <div align="center">
   <picture>
@@ -95,20 +131,21 @@ For opportunities or questions about my work, [email me](mailto:deshanfernando67
 
 <p align="center"><sub>Generated daily from my public contribution graph.</sub></p>
 
-## ⚡ How I approach a project
+## ⚡ Engineering Approach
 
 <div align="center">
   <img src="./assets/build-flow.svg" alt="Understand the problem, design the API, build the interface, test and iterate" width="800" />
 </div>
 
-## 🌱 Currently exploring
+## 🌱 Currently Exploring
 
-- Backend architecture and API integration patterns.
-- Database query optimization and reliable authentication flows.
-- Clear documentation, reproducible setup and useful automated tests.
+- Low-level desktop audio routing, IPC, and cross-platform native UI performance.
+- Distributed backend architecture, caching, and event-driven messaging patterns.
+- Reproducible ML inference pipelines, automated testing, and clean documentation.
 
 <div align="center">
-  <a href="https://deshanfdo.github.io/Portfolio/">Explore my portfolio</a> ·
+  <a href="https://deshanfdo.github.io/Portfolio/">Portfolio (Professional)</a> ·
+  <a href="https://deshanfdo.github.io/Portfolio/fortnite">Portfolio (Fortnite Edition)</a> ·
   <a href="mailto:deshanfernando67@gmail.com">Discuss an opportunity</a>
   <br /><br />
   <img src="./assets/footer-banner.svg" alt="Thanks for visiting — let's connect" width="800" />
