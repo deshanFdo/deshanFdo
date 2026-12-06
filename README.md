@@ -54,24 +54,24 @@ Final-year Computer Science undergraduate at the University of Westminster / IIT
 
 <div align="center">
   <a href="https://github.com/deshanFdo/bluetooth-AUX">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=deshanFdo&repo=bluetooth-AUX&bg_color=0d1117&title_color=818cf8&icon_color=2dd4bf&text_color=c9d1d9&border_color=30363d" alt="bluetooth-AUX" width="390" />
+    <img src="./assets/pins/bluetooth-AUX.svg" alt="bluetooth-AUX" width="390" />
   </a>
   <a href="https://github.com/deshanFdo/Portfolio">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=deshanFdo&repo=Portfolio&bg_color=0d1117&title_color=818cf8&icon_color=2dd4bf&text_color=c9d1d9&border_color=30363d" alt="Portfolio" width="390" />
+    <img src="./assets/pins/Portfolio.svg" alt="Portfolio" width="390" />
   </a>
   <br />
   <a href="https://github.com/deshanFdo/taskflow-nestjs-api">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=deshanFdo&repo=taskflow-nestjs-api&bg_color=0d1117&title_color=818cf8&icon_color=2dd4bf&text_color=c9d1d9&border_color=30363d" alt="taskflow-nestjs-api" width="390" />
+    <img src="./assets/pins/taskflow-nestjs-api.svg" alt="taskflow-nestjs-api" width="390" />
   </a>
   <a href="https://github.com/deshanFdo/apiPortal">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=deshanFdo&repo=apiPortal&bg_color=0d1117&title_color=818cf8&icon_color=2dd4bf&text_color=c9d1d9&border_color=30363d" alt="apiPortal" width="390" />
+    <img src="./assets/pins/apiPortal.svg" alt="apiPortal" width="390" />
   </a>
   <br />
   <a href="https://github.com/deshanFdo/nestjs-issue-desk">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=deshanFdo&repo=nestjs-issue-desk&bg_color=0d1117&title_color=818cf8&icon_color=2dd4bf&text_color=c9d1d9&border_color=30363d" alt="nestjs-issue-desk" width="390" />
+    <img src="./assets/pins/nestjs-issue-desk.svg" alt="nestjs-issue-desk" width="390" />
   </a>
   <a href="https://github.com/deshanFdo/voice-notepad-desktopapp">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=deshanFdo&repo=voice-notepad-desktopapp&bg_color=0d1117&title_color=818cf8&icon_color=2dd4bf&text_color=c9d1d9&border_color=30363d" alt="voice-notepad-desktopapp" width="390" />
+    <img src="./assets/pins/voice-notepad-desktopapp.svg" alt="voice-notepad-desktopapp" width="390" />
   </a>
 </div>
 

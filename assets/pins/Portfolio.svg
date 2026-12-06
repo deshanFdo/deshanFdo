@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="390" height="132" viewBox="0 0 390 132" role="img" aria-label="Portfolio">
+  <rect x="0.5" y="0.5" width="389" height="131" rx="8" fill="#0d1117" stroke="#30363d"/>
+  <path d="M22 21.75A1.75 1.75 0 0 1 23.75 20h8.5c.966 0 1.75.784 1.75 1.75v11.5A1.75 1.75 0 0 1 32.25 35h-8.5A1.75 1.75 0 0 1 22 33.25Zm1.75-.25a.25.25 0 0 0-.25.25v8.5h8.5v-8.5a.25.25 0 0 0-.25-.25Zm0 10v1.75c0 .138.112.25.25.25h8.5a.25.25 0 0 0 .25-.25V31.5Z" fill="#2dd4bf"/>
+  <text x="44" y="32" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="600" fill="#818cf8">Portfolio</text>
+  <text x="22" y="58" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#c9d1d9">Dual-theme Software Engineer portfolio (Pro &amp;</text>
+  <text x="22" y="76" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#c9d1d9">Fortnite editions) built with Next.js static export.</text>
+  <circle cx="27" cy="108" r="5" fill="#3178c6"/>
+  <text x="38" y="112" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#8b949e">TypeScript · Next.js</text>
+  <text x="368" y="112" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#2dd4bf" text-anchor="end">Live Site</text>
+</svg>
