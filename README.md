@@ -15,7 +15,7 @@ Final-year Computer Science undergraduate at the University of Westminster / IIT
 
 **Open to Associate Software Engineer and Software Engineer opportunities.**
 
-[Portfolio (Professional)](https://deshanfdo.github.io/Portfolio/) · [Portfolio (Fortnite Edition)](https://deshanfdo.github.io/Portfolio/fortnite) · [Email](mailto:deshanfernando67@gmail.com) · [LinkedIn](https://linkedin.com/in/DeshanFdo31)
+[Portfolio (Professional)](https://deshanfdo.github.io/Portfolio/) · [Portfolio (Fortnite Edition)](https://deshanfdo.github.io/Portfolio/fortnite) · <a href="https://mail.google.com/mail/?view=cm&fs=1&to=deshanfernando67@gmail.com&su=Let%27s%20Connect%20-%20Software%20Engineering%20Opportunity&body=Hi%20Deshan%2C%0A%0AI%20came%20across%20your%20GitHub%20profile%20and%20would%20like%20to%20connect%20regarding%20" target="_blank" rel="noopener noreferrer">Email (Gmail)</a> · [LinkedIn](https://linkedin.com/in/DeshanFdo31)
 
 ---
 
@@ -124,7 +124,7 @@ Final-year Computer Science undergraduate at the University of Westminster / IIT
 - **BSc (Hons) in Computer Science** — University of Westminster, UK (at IIT, Sri Lanka) · Expected May 2027
 - **Foundation Certificate in Higher Education IT** — Informatics Institute of Technology (IIT), Sri Lanka · Distinction
 
-For opportunities or questions about my work, [email me](mailto:deshanfernando67@gmail.com).
+For opportunities or questions about my work, <a href="https://mail.google.com/mail/?view=cm&fs=1&to=deshanfernando67@gmail.com&su=Let%27s%20Connect%20-%20Software%20Engineering%20Opportunity&body=Hi%20Deshan%2C%0A%0AI%20came%20across%20your%20GitHub%20profile%20and%20would%20like%20to%20connect%20regarding%20" target="_blank" rel="noopener noreferrer">email me via Gmail</a>.
 
 ---
 
@@ -169,7 +169,7 @@ For opportunities or questions about my work, [email me](mailto:deshanfernando67
 <div align="center">
   <a href="https://deshanfdo.github.io/Portfolio/">Portfolio (Professional)</a> ·
   <a href="https://deshanfdo.github.io/Portfolio/fortnite">Portfolio (Fortnite Edition)</a> ·
-  <a href="mailto:deshanfernando67@gmail.com">Discuss an opportunity</a>
+  <a href="https://mail.google.com/mail/?view=cm&fs=1&to=deshanfernando67@gmail.com&su=Let%27s%20Connect%20-%20Software%20Engineering%20Opportunity&body=Hi%20Deshan%2C%0A%0AI%20came%20across%20your%20GitHub%20profile%20and%20would%20like%20to%20connect%20regarding%20" target="_blank" rel="noopener noreferrer">Discuss an opportunity</a>
   <br /><br />
   <img src="./assets/footer-banner.svg" alt="Thanks for visiting — let's connect" width="800" />
 </div>
