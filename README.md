@@ -171,5 +171,7 @@ For opportunities or questions about my work, <a href="https://mail.google.com/m
   <a href="https://deshanfdo.github.io/Portfolio/fortnite">Portfolio (Fortnite Edition)</a> ·
   <a href="https://mail.google.com/mail/?view=cm&fs=1&to=deshanfernando67@gmail.com&su=Let%27s%20Connect%20-%20Software%20Engineering%20Opportunity&body=Hi%20Deshan%2C%0A%0AI%20came%20across%20your%20GitHub%20profile%20and%20would%20like%20to%20connect%20regarding%20" target="_blank" rel="noopener noreferrer">Discuss an opportunity</a>
   <br /><br />
-  <img src="./assets/footer-banner.svg" alt="Thanks for visiting — let's connect" width="800" />
+  <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=deshanfernando67@gmail.com&amp;su=Software%20Engineering%20Opportunity%20%E2%80%94%20Deshan%20Fernando&amp;body=Hi%20Deshan%2C%0A%0A" target="_blank" rel="noopener noreferrer">
+    <img src="./assets/footer-banner.svg" alt="Thanks for visiting — let's connect" width="800" />
+  </a>
 </div>
